@@ -2,7 +2,7 @@
 
 *Concept · 30 november 2026 · hoort bij [00 De metrolijn](00%20De%20metrolijn.md) · voorstel, nog te toetsen met de poortwachters en het team*
 
-Wie het huis verlaat, checkt drie dingen: telefoon, portemonnee, sleutels. Het beeld komt van de internetmeme phone, wallet, keys ([video](https://www.youtube.com/watch?v=e9N6_Tj9u2U)). In deze versie heeft elke poort van de metrolijn op dezelfde manier drie dingen die er moeten zijn voordat een project doorgaat. Bij elk ding hoort één controlevraag. Een vraag mag meerdere zaken bevatten. Het oordeel zelf blijft de werkvraag van het station, en dat oordeel is van mensen.
+Wie het huis verlaat, checkt drie dingen: telefoon, portemonnee, sleutels. Het beeld komt van de internetmeme phone, wallet, keys ([het liedje](https://www.youtube.com/watch?v=e9N6_Tj9u2U)). In deze versie heeft elke poort van de metrolijn op dezelfde manier drie dingen die er moeten zijn voordat een project doorgaat. Bij elk ding hoort één controlevraag. Een vraag mag meerdere zaken bevatten. Het oordeel zelf blijft de werkvraag van het station, en dat oordeel is van mensen.
 
 De drie controlevragen zijn de punt van een piramide. Daaronder kunnen veel artefacten en processen liggen, die elk helpen om een vraag te beantwoorden. Die staan op de pagina per station.
 

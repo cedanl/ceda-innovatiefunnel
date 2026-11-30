@@ -33,7 +33,7 @@ De stations heten naar wat er ligt. De werkvraag zegt wat er gebeurt. Een vraag 
 
 Tussen twee stations ligt een poort. Daar wordt de werkvraag van het station beantwoord, met de artefacten die in dat station zijn gemaakt. Elke poort eindigt met een besluit dat wordt vastgelegd: met wie er gesproken is, wat er verzameld is, wat er besloten is en waarom. Bij elke poort hoort ook een prognose voor het volgende station: wie er nodig is en hoe lang het duurt.
 
-Bij elke poort horen drie controlevragen: drie dingen die er moeten zijn voordat het project doorgaat (zie [Controlevragen per poort](01%20Controlevragen%20per%20poort.md)). Het besluit komt in het [0.1 Poortdocument](artefacten/0.1%20Poortdocument.md), dat bij elke poort dezelfde vorm heeft. Beide zijn een voorstel dat nog wordt getoetst.
+Bij elke poort horen drie controlevragen: drie dingen die er moeten zijn voordat het project doorgaat, naar [het liedje phone, wallet, keys](https://www.youtube.com/watch?v=e9N6_Tj9u2U) (zie [Controlevragen per poort](01%20Controlevragen%20per%20poort.md)). Het besluit komt in het [0.1 Poortdocument](artefacten/0.1%20Poortdocument.md), dat bij elke poort dezelfde vorm heeft. Beide zijn een voorstel dat nog wordt getoetst.
 
 De uitkomsten van een poort zijn door, terug, zijspoor, samenvoegen met iets wat al loopt, of stoppen. Niet elke uitkomst komt bij elke poort voor.
 
