@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" font-family="Plus Jakarta Sans, Arial, sans-serif">
+<rect width="1400" height="420" rx="16" fill="#F4F4F6"/>
+<rect x="0" y="250" width="1400" height="170" rx="0" fill="#F3DFC2" opacity="0.45"/>
+<text x="40" y="52" font-size="28" font-weight="800">De CEDA-metrolijn</text>
+<text x="40" y="82" font-size="16" fill="#444">Zes stations, elk met een werkvraag. Nee is bij elke poort een normale uitkomst.</text>
+<text x="40" y="400" font-size="13" letter-spacing="5" fill="#DD784B" font-weight="700">SAMEN MET DE INSTELLINGEN</text>
+<line x1="60" y1="200" x2="1340" y2="200" stroke="#7B2D8E" stroke-width="14" stroke-linecap="round"/>
+<rect x="213.0" y="187" width="30" height="26" rx="13" fill="#3D68EC"/><text x="228.0" y="205" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="110" cy="200" r="17" fill="#fff" stroke="#000" stroke-width="5"/>
+<text x="110" y="162" font-size="22" font-weight="700" text-anchor="middle">1 Signaal</text>
+<text x="110" y="252" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">Pakken we</text>
+<text x="110" y="272" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">dit op?</text>
+<rect x="449.0" y="187" width="30" height="26" rx="13" fill="#3D68EC"/><text x="464.0" y="205" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="346" cy="200" r="17" fill="#fff" stroke="#000" stroke-width="5"/>
+<text x="346" y="162" font-size="22" font-weight="700" text-anchor="middle">2 Verkenning</text>
+<text x="346" y="252" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">Is een MVP de</text>
+<text x="346" y="272" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">investering waard?</text>
+<rect x="685.0" y="187" width="30" height="26" rx="13" fill="#3D68EC"/><text x="700.0" y="205" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<circle cx="582" cy="200" r="17" fill="#fff" stroke="#000" stroke-width="5"/>
+<text x="582" y="162" font-size="22" font-weight="700" text-anchor="middle">3 MVP</text>
+<text x="582" y="252" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">Werkt het, en</text>
+<text x="582" y="272" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">wil iemand het?</text>
+<rect x="921.0" y="187" width="30" height="26" rx="13" fill="#3D68EC"/><text x="936.0" y="205" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="818" cy="200" r="17" fill="#fff" stroke="#000" stroke-width="5"/>
+<text x="818" y="162" font-size="22" font-weight="700" text-anchor="middle">4 Beta</text>
+<text x="818" y="252" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">Werkt het bij drie</text>
+<text x="818" y="272" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">instellingen, zonder maatwerk?</text>
+<rect x="1157.0" y="187" width="30" height="26" rx="13" fill="#3D68EC"/><text x="1172.0" y="205" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<circle cx="1054" cy="200" r="17" fill="#fff" stroke="#000" stroke-width="5"/>
+<text x="1054" y="162" font-size="22" font-weight="700" text-anchor="middle">5 Live</text>
+<text x="1054" y="252" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">Kan elke instelling het gebruiken,</text>
+<text x="1054" y="272" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">en neemt iemand het in beheer?</text>
+<circle cx="1290" cy="200" r="17" fill="#fff" stroke="#000" stroke-width="5"/>
+<text x="1290" y="162" font-size="22" font-weight="700" text-anchor="middle">6 Beheer</text>
+<text x="1290" y="252" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">Wie draagt het,</text>
+<text x="1290" y="272" font-size="14.5" fill="#222" text-anchor="middle" font-style="italic">en is het nog nodig?</text>
+<g transform="translate(1120,30)"><rect width="250" height="70" rx="8" fill="#fff"/><circle cx="22" cy="22" r="8" fill="#fff" stroke="#000" stroke-width="3"/><text x="40" y="27" font-size="14">Station met werkvraag</text><rect x="9" y="40" width="26" height="20" rx="10" fill="#3D68EC"/><text x="40" y="55" font-size="14">Poort, met besluit</text></g>
+</svg>
