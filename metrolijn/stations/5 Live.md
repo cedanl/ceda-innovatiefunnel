@@ -12,7 +12,7 @@ De drie dingen bij poort 5 (voorstel): **aansluiting, gebruik, beheerder.**
 
 | | Controlevraag | Waar staat het antwoord | Wat als ja telt (voorstel) | Hoe het antwoord er komt |
 |---|---|---|---|---|
-| 1 Aansluiting | Kan een nieuwe instelling zelf aansluiten? | In de repository en in de [4.4 Dienstbeschrijving](../artefacten/4.4%20Dienstbeschrijving.md) | De eindgebruiker doorloopt het stappenplan zonder moeite, zoals in de werksessie van 22 oktober werd genoemd, en het werkt zonder maatwerk. | *Nog te bepalen* |
+| 1 Aansluiting | Kan een nieuwe instelling zelf aansluiten? | In de repository en in de [4.4 Productkaart](../artefacten/4.4%20Productkaart.md) | De eindgebruiker doorloopt het stappenplan zonder moeite, zoals in de werksessie van 22 oktober werd genoemd, en het werkt zonder maatwerk. | *Nog te bepalen* |
 | 2 Gebruik | Wordt het gebruikt, en hoe zien we dat? | Bij de instellingen, en bij producten die niet bij een instelling draaien in de logs | Meerdere instellingen gebruiken het. In de werksessie van 22 oktober werd vijf genoemd. | *Nog te bepalen* |
 | 3 Beheerder | Wie neemt het in beheer, en waar landt het? | Buiten de repository | Er is een partij die het beheer draagt. | *Nog te bepalen. Volgens de coördinator vraagt dit een structurele landingsplek voor beheer, en is dit geen vraag per tool.* |
 
@@ -41,4 +41,4 @@ De drie dingen bij poort 5 (voorstel): **aansluiting, gebruik, beheerder.**
 - Wat live betekent: draaien of gebruikt worden. Zie ook [4 Beta](4%20Beta.md).
 - Het aantal instellingen: drie volgens de coördinator, vijf volgens de werksessie.
 - Wie beheert, en of er een structurele landingsplek komt. De sectorvoorziening, beheer voor de hele sector ook na Npuls, moet volgens het gesprek van 2 november nog worden bepaald.
-- Welke artefacten en processen onder de drie vragen horen. De [4.4 Dienstbeschrijving](../artefacten/4.4%20Dienstbeschrijving.md) is een mogelijke kandidaat.
+- Welke artefacten en processen onder de drie vragen horen. De [4.4 Productkaart](../artefacten/4.4%20Productkaart.md) is een mogelijke kandidaat.

@@ -18,14 +18,16 @@ De metrolijn is bedoeld als gedeelde taal en als set enabling constraints, niet 
 
 De [procesplaat](01%20Controlevragen%20per%20poort.md) laat daarnaast per poort de drie controlevragen zien, en per station de artefacten en processen.
 
-| Station | Werkvraag | Wat er gebeurt |
-|---|---|---|
-| 1 Signaal | Pakken we dit op? | Inchecken: een persoonlijk gesprek met de indiener, en een maandelijkse weging |
-| 2 Verkenning | Is een MVP de investering waard? | Samen met de instellingen verkennen wat er gebouwd moet worden, voor wie, met welke data |
-| 3 MVP | Werkt het, en wil iemand het? | Een eerste ruwe versie bouwen en toetsen. De code is speelcode en gaat niet mee naar Beta |
-| 4 Beta | Werkt het bij drie instellingen, zonder maatwerk? | Opnieuw en degelijk bouwen, met echte data bij meerdere instellingen |
-| 5 Live | Kan elke instelling het gebruiken, en neemt iemand het in beheer? | Beschikbaar voor alle instellingen, met een handtekening van een instelling |
-| 6 Beheer | Wie draagt het, en is het nog nodig? | Onderhouden, of bewust uitfaseren |
+| Station | Werkvraag | Wat er gebeurt | Een product staat hier als (voorstel) |
+|---|---|---|---|
+| 1 Signaal | Pakken we dit op? | Inchecken: een persoonlijk gesprek met de indiener, en een maandelijkse weging | Het is vastgelegd als signaal, en er is nog niet besloten om te verkennen |
+| 2 Verkenning | Is een MVP de investering waard? | Samen met de instellingen verkennen wat er gebouwd moet worden, voor wie, met welke data | Er is besloten om te verkennen. Er wordt met instellingen uitgezocht wat er nodig is, en er wordt nog niets gebouwd |
+| 3 MVP | Werkt het, en wil iemand het? | Een eerste ruwe versie bouwen en toetsen. De code is speelcode en gaat niet mee naar Beta | Er is besloten een MVP te bouwen. Er is een eerste ruwe versie in de maak of klaar, die met gebruikers wordt getoetst |
+| 4 Beta | Werkt het bij drie instellingen, zonder maatwerk? | Opnieuw en degelijk bouwen, met echte data bij meerdere instellingen | Er is besloten opnieuw en degelijk te bouwen. Het product wordt met echte data uitgerold bij de eerste instellingen |
+| 5 Live | Kan elke instelling het gebruiken, en neemt iemand het in beheer? | Beschikbaar voor alle instellingen, met een handtekening van een instelling | Een instelling heeft vastgelegd dat het product live kan. Het is beschikbaar voor andere instellingen, en het beheer is nog niet overgedragen |
+| 6 Beheer | Wie draagt het, en is het nog nodig? | Onderhouden, of bewust uitfaseren | Een partij draagt het beheer |
+
+*De laatste kolom is een voorstel van 2 december 2026.* In het reviewgesprek met de poortwachter Beta kwam naar voren dat vastgelegd moet zijn waaraan je herkent op welk station een product staat, zeker als een machine de producten plaatst. De eenvoudigste regel is: een product staat op het station waarvan de poort nog niet is gepasseerd. Die regel werkt pas als poortbesluiten worden vastgelegd. Tot die tijd zijn de omschrijvingen in de laatste kolom een hulpmiddel. Ze zijn afgeleid uit de stationspagina's en nog niet met het team besproken.
 
 De stations heten naar wat er ligt. De werkvraag zegt wat er gebeurt. Een vraag om doorontwikkeling is een nieuw signaal en begint weer bij station 1.
 
@@ -42,7 +44,7 @@ De uitkomsten van een poort zijn door, terug, zijspoor, samenvoegen met iets wat
 | Poort | Wie beslist | Stand |
 |---|---|---|
 | Poort 1, van Signaal naar Verkenning | De coördinator en het teamlid dat het signaal ophaalde, na de maandelijkse weging met de poortwachter Signaal | Uit het gesprek van 16 november |
-| Poort 2, van Verkenning naar MVP | Het team, met een stem voor wie de verkenning deed | Nog te bevestigen |
+| Poort 2, van Verkenning naar MVP | Het CEDA-team beslist; wie de verkenning deed, beslist mee | Nog te bevestigen, ook of de instellingen meebeslissen |
 | Poort 3, van MVP naar Beta | De coördinator én SURF; het mandaat bij de instellingen verschilt per project | Nog te bevestigen |
 | Poort 4, van Beta naar Live | Een instelling tekent; de coördinator en SURF beslissen aan de kant van CEDA | Nog te bevestigen |
 | Poort 5, van Live naar Beheer | Open | Hangt af van een landingsplek voor beheer |
@@ -57,18 +59,25 @@ Het voorstel is dat de trekker bij CEDA de poort voorbereidt, samen met de portf
 | Teamlid | CEDA | Haalt het signaal op en voert het incheckgesprek |
 | Coördinator | CEDA | Bewaakt het belang en de strategie van CEDA; beslist mee bij de eerste poort |
 | Poortwachter | CEDA | Bewaakt per station de werkvraag en verfijnt de poort |
-| Kartrekker | Instelling | Iemand met gewicht en mandaat, met een lijn naar het bestuur |
-| Projectleider | Meestal instelling | Organiseert het project vanaf Verkenning: overleg, planning en afgevaardigden |
-| Trekker bij CEDA | CEDA | Eén persoon binnen CEDA die het project draagt. Bereidt de poort voor, samen met de portfolio- en projectmanager. *De naam van deze rol is een voorstel.* |
+| Kartrekker | Instelling | De sponsor bij de instelling: iemand met gewicht en mandaat, met een lijn naar het bestuur. Per instelling is er één sponsor, en dat is de kartrekker |
+| Trekker bij CEDA | CEDA | Eén persoon binnen CEDA die het project draagt. Bereidt de poort voor, samen met de portfolio- en projectmanager. *De naam van deze rol is een voorstel.* Wie de trekker van een project is, staat nu nergens vast. Voorstel: in de kop van het [0.1 Poortdocument](artefacten/0.1%20Poortdocument.md), vanaf poort 2 |
+| Verbinder bij CEDA | CEDA | *Nieuwe rol, ingebracht door de coördinator op 2 december.* Iemand die niet programmeert en het project verbindt: organiseren, uitnodigen, het contact met de instelling, en het projectmatige deel vastleggen in GitHub. De reden: wie bouwt, wil eerst iets af hebben voordat er georganiseerd wordt. De verbinder vervangt de projectleider uit de eerste versie. *Nog te bevestigen: of de verbinder naast de trekker komt of in plaats daarvan* |
 | Portfolio- en projectmanager | CEDA | *Nieuwe rol; de taken zijn een voorstel.* Houdt het overzicht over de projecten op de lijn, bereidt de poorten voor samen met de trekker bij CEDA, en doet het werk rond de poorten dat buiten de code ligt, zoals het gesprek met de instelling |
+| MKM-ontwikkelaar | CEDA | *Nieuwe rol; een voorstel.* Bouwt en onderhoudt MKM, de projectdocumentatie in Git die mens en machine allebei lezen, en de skills en agents die daarop werken |
 
 Eén persoon kan meer dan één rol hebben.
+
+**Vooruitblik bij de MKM-ontwikkelaar.** De kwartiermaker van de metrolijn verwacht dat MKM op termijn veel van het werk rond de poorten kan doen. Denkbaar is zelfs een agent per poort, die het station ervoor begeleidt samen met de trekker bij CEDA en de andere teamleden. Dit is een beeld dat nog ontwikkeld moet worden: er is niets van gebouwd of afgesproken. In hoe het team nu al werkt, is er volgens de kwartiermaker wel al iets van te zien. Zo bekeken is de hele metrolijn ook te lezen als een briefing voor MKM: wat er per station en per poort gevraagd wordt, is wat MKM zou moeten kunnen lezen en ondersteunen. Zie ook [Skills bij de metrolijn](skills/Skills%20%28concept%29.md).
 
 ## Hoe de metrolijn verandert
 
 *Voorstel.* De metrolijn is een eerste versie. Een deel komt uit de gesprekken met het team en staat er als afspraak. Een deel is een voorstel, en een deel is nog open. Elke pagina eindigt daarom met wat een voorstel is en wat nog open staat.
 
 Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet werkt, kan dat inbrengen als issue op het CEDA Board of als pull request op de pagina zelf. De poortwachter van het station kijkt mee. Een stap bewust overslaan mag, met een reden erbij. Komt dezelfde reden vaak terug, dan is dat een aanleiding om de pagina aan te passen. Een vast moment om de hele lijn te herzien is nog niet afgesproken. Wie de werkwijze beheert na december 2026 is ook nog niet afgesproken.
+
+Een suggestie uit de review: af en toe met het team nalopen of elk product op het goede station staat. Is het team het daar niet over eens, dan is de vraag of de plaatsing niet klopt of de metrolijn.
+
+Wat er sinds de eerste versie is veranderd, en waarom, staat in [Wijzigingen](04%20Wijzigingen.md).
 
 ## Principes
 
@@ -78,11 +87,11 @@ Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet
 
 - Wie een poort bijeenroept en wie het besluit vastlegt.
 - De naam trekker bij CEDA, en of die rol samenvalt met de ontwikkelaar van CEDA uit [2 Verkenning](stations/2%20Verkenning.md).
-- Het verschil tussen de projectleider, die vaak vanuit een instelling komt, en de projectmanager bij CEDA.
+- De rollen bij CEDA rond een project: de trekker, de verbinder en de portfolio- en projectmanager. Welke rollen blijven, en welke samenvallen.
 - Wie namens SURF meebeslist bij poort 3 en poort 4.
-- Het verschil tussen de kartrekker en de sponsor bij een instelling.
 - Wat er na de uitkomst terug of zijspoor gebeurt bij de poorten na poort 1. De [1.5 Zijspoorherziening](processen/1.5%20Zijspoorherziening.md) gaat alleen over signalen.
 - Wie de werkwijze beheert na december 2026.
+- Of er een limiet geldt voor het aantal producten per station. Dat raakt controlevraag 3 Ruimte bij poort 1.
 - De precieze plek van het overzicht van lopende projecten op [github.com/cedanl](https://github.com/cedanl). Dat overzicht is bij poort 1 nodig.
 - De antwoorden die volgens de controlevragen in de repository staan, zijn nog niet bij een echte repository getoetst.
 
@@ -91,6 +100,7 @@ Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet
 - [Controlevragen per poort](01%20Controlevragen%20per%20poort.md)
 - [Waar de metrolijn op voortbouwt](03%20Waar%20de%20metrolijn%20op%20voortbouwt.md)
 - [Begrippen](02%20Begrippen.md)
+- [Wijzigingen](04%20Wijzigingen.md)
 - Stations
   - [1 Signaal](stations/1%20Signaal.md)
   - [2 Verkenning](stations/2%20Verkenning.md)
@@ -113,7 +123,7 @@ Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet
   - [4.1 Implementatieafspraak](artefacten/4.1%20Implementatieafspraak.md)
   - [4.2 Gereedheidstoets](artefacten/4.2%20Gereedheidstoets.md)
   - [4.3 Beheerhandboek](artefacten/4.3%20Beheerhandboek.md)
-  - [4.4 Dienstbeschrijving](artefacten/4.4%20Dienstbeschrijving.md)
+  - [4.4 Productkaart](artefacten/4.4%20Productkaart.md)
 - Processen
   - [1.4 Signaalweging](processen/1.4%20Signaalweging.md)
   - [1.5 Zijspoorherziening](processen/1.5%20Zijspoorherziening.md)

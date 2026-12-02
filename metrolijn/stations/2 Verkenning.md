@@ -9,7 +9,7 @@ Verkenning is bij CEDA tot nu toe vaak overgeslagen, omdat het team denkt al te 
 ## Wat er gebeurt
 
 1. Het station begint met het [1.3 Initiatiedocument](../artefacten/1.3%20Initiatiedocument.md): wat al bekend is, de verkenningsvraag, de te toetsen aanname, de tijdbox en het stopmoment.
-2. De verkensessie is ook de kick-off. Het eerste deel gaat over het team: de drie basisrollen (instelling, CEDA als ontwikkelaar, een projectleider), de kartrekker met gewicht bij de instelling en het ritme van overleg. In het tweede deel vullen de instellingen en CEDA samen het [2.1 Verkencanvas](../artefacten/2.1%20Verkencanvas.md) in. Samen invullen zorgt voor draagvlak; zonder het onderwijs werkt straks niemand ermee.
+2. De verkensessie is ook de kick-off. Het eerste deel gaat over het team: de drie basisrollen (instelling, CEDA als ontwikkelaar, een verbinder bij CEDA), de kartrekker als sponsor bij de instelling en het ritme van overleg. In het tweede deel vullen de instellingen en CEDA samen het [2.1 Verkencanvas](../artefacten/2.1%20Verkencanvas.md) in. Samen invullen zorgt voor draagvlak; zonder het onderwijs werkt straks niemand ermee.
 3. Daarna verdiepen gesprekken en uitzoekwerk wat open bleef, vooral rond data.
 4. Bij de poort ligt het canvas met een voorstel voor de MVP en een prognose: wat we bouwen, voor wie, met welke data, welke aanname de MVP toetst, wie er nodig is en hoe lang het duurt.
 
@@ -29,8 +29,8 @@ Bij de poort ligt het verkencanvas met een voorstel voor de MVP. Een eigen momen
 
 ## Het besluit
 
-- **Wie zegt ja.** Het team, waarbij wie de verkenning deed een stem heeft. *Nog te bevestigen.*
-- **De prognose voor de MVP.** Wie er nodig is en hoe lang het duurt.
+- **Wie zegt ja.** Het CEDA-team beslist. Wie de verkenning deed, beslist mee, omdat die de haalbaarheid het beste kan inschatten. *Nog te bevestigen: of het om het CEDA-team gaat, en of de instellingen ook meebeslissen.*
+- **De prognose voor de MVP.** Wie er nodig is en hoe lang het duurt. *Voorstel van 2 december:* ook het uiterste moment voor poort 3, als datum of als aantal demo's. Op dat moment wordt poort 3 gehouden, ook als de MVP niet af is (zie [3 MVP](3%20MVP.md), Stoppen en stopsignalen).
 - **Uitkomsten.** Door naar MVP, terug voor meer verkenning, zijspoor, of stoppen.
 - **Vastleggen.** In het [0.1 Poortdocument](../artefacten/0.1%20Poortdocument.md).
 
