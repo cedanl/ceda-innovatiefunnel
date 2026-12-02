@@ -14,9 +14,12 @@
 | CEDA Board | Het bord waarop het team acties als issues bijhoudt |
 | How Do You Do's | Een terugkerend moment van het team waar onder meer interne demo's plaatsvinden |
 | MKM | Mutual knowledge management: projectdocumentatie in Git die mens en machine allebei lezen |
+| MKM-ontwikkelaar | Voorgestelde rol bij CEDA: bouwt en onderhoudt MKM en de skills en agents die daarop werken |
 | Skill | Een instructie waarmee een AI-agent een vaste taak uitvoert, zoals een repository lezen en een eerste versie van een artefact opstellen. De skills van de metrolijn zijn nog niet gebouwd |
 | Trekker bij CEDA | De ene persoon binnen CEDA die een project draagt en de poort voorbereidt. Niet te verwarren met de kartrekker, die bij de instelling zit |
-| Kartrekker | Iemand bij de instelling met gewicht en mandaat, met een lijn naar het bestuur |
+| Kartrekker | De sponsor bij de instelling: iemand met gewicht en mandaat, met een lijn naar het bestuur. Per instelling is er één |
+| Verbinder bij CEDA | Iemand bij CEDA die niet programmeert en het project verbindt: organiseren, uitnodigen, het contact met de instelling. Vervangt de projectleider uit de eerste versie |
+| Productkaart | Omschrijving van wat een instelling krijgt als ze een product gebruikt. Heette eerder dienstbeschrijving |
 | Sectordoel | Een doel voor de sector waar CEDA aan werkt. De sectordoelen staan op [npuls.nl/sectordoelen](https://npuls.nl/sectordoelen) |
 | Knikkerbaan | De werkwijze voor experimenteerprojecten van het team kennisinfrastructuur bij Npuls, waar de metrolijn onderdelen van overnam |
 | DatCan | Een canvas van de VU voor datatoepassingen, een van de bronnen van het 2.1 Verkencanvas |

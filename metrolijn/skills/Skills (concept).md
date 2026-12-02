@@ -21,6 +21,10 @@ Een skill vraagt niets verplichts. Wie een stap overslaat, kan dat, met een rede
 | Waarde | Vraagt of de waarde van een product in een getal kan, en legt vast waarom niet als dat niet kan | Veld in het [3.5 Poortdocument MVP](../artefacten/3.5%20Poortdocument%20MVP.md) | 3 MVP |
 | Positie op de lijn | Leest de repository's van alle projecten en bepaalt per project op welk station het staat en wat er voor de volgende poort nog ontbreekt | Overzicht van de portefeuille | Alle stations |
 
+## Eerste proef, 1 december 2026
+
+De poortwachter Beta heeft uit zichzelf een eerste overzicht gemaakt in de geest van de skill Positie op de lijn: de repository's van CEDA zijn uitgelezen en de producten zijn op de stations van de metrolijn geplaatst, met per product een inschatting bij de drie controlevragen van de poort. De plaatsing is een inschatting uit de repository's en is nog niet door het team nagekeken. De proef laat zien dat de metrolijn als invoer voor een machine bruikbaar is, en dat daarvoor per station vast moet liggen waaraan je herkent dat een product daar staat.
+
 ## Hoe skills de werkwijze kennen
 
 Om de goede vragen op het goede moment te stellen, moet de agent de werkwijze kennen: de stations, de werkvragen, de artefacten en de poorten. De metrolijn zelf is daarom de basis voor elke skill. De kennis van het team komt erbij via mutual knowledge management: projectdocumentatie in Git, die mens en machine allebei lezen.

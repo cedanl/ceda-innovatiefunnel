@@ -5,7 +5,7 @@
 | Kandidaat | Waar het vandaan komt |
 |---|---|
 | Met de instellingen, niet voor de instellingen | Werksessie 22 oktober en nagesprek met de coördinator |
-| Nee is bij elke poort een normale uitkomst | Uitwerking van de werkvragen, 16 november |
+| Nee is bij elke poort een normale uitkomst. Aan het begin van de lijn komt nee vaker voor: bij een signaal is niet oppakken het uitgangspunt | Uitwerking van de werkvragen, 16 november; aangevuld door de coördinator op 2 december |
 | Minstens twee instellingen | Gesprek met de poortwachter Signaal, 16 november |
 | Samenvoegen gaat voor iets nieuws | Gesprek met de poortwachter Signaal, 16 november |
 | Data eerst | Gesprek met de poortwachter Verkenning, 16 november |
