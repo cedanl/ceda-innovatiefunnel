@@ -10,7 +10,7 @@ De metrolijn is de werkwijze waarmee CEDA zo'n vraag van signaal tot beheer bren
 
 De metrolijn bouwt voort op wat het team al deed en al had gemaakt. Wat er al was en wat nieuw is, staat op [Waar de metrolijn op voortbouwt](03%20Waar%20de%20metrolijn%20op%20voortbouwt.md).
 
-De metrolijn is bedoeld als gedeelde taal en als set enabling constraints, niet als voorschrift. Wie een stap bewust overslaat, kan dat, als er een reden bij staat. De lijn wordt verfijnd zolang het team ermee werkt.
+De metrolijn is bedoeld als gedeelde taal en als set [enabling constraints](https://www.youtube.com/watch?v=YKmr1sAX6wc), niet als voorschrift. Wie een stap bewust overslaat, kan dat, als er een reden bij staat. De lijn wordt verfijnd zolang het team ermee werkt.
 
 ## De lijn
 

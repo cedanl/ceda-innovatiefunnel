@@ -24,7 +24,7 @@
 | Sectordoel | Een doel voor de sector waar CEDA aan werkt. De sectordoelen staan op [npuls.nl/sectordoelen](https://npuls.nl/sectordoelen) |
 | Knikkerbaan | De werkwijze voor experimenteerprojecten van het team kennisinfrastructuur bij Npuls, waar de metrolijn onderdelen van overnam |
 | DatCan | Een canvas van de VU voor datatoepassingen, een van de bronnen van het 2.1 Verkencanvas |
-| Enabling constraints | Afspraken die richting geven zonder voor te schrijven hoe het werk precies moet |
+| [Enabling constraints](https://www.youtube.com/watch?v=YKmr1sAX6wc) | Afspraken die richting geven zonder voor te schrijven hoe het werk precies moet. De link gaat naar een video over het begrip |
 
 ## Open punt
 
