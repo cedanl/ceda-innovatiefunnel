@@ -1,6 +1,6 @@
 # De CEDA-metrolijn
 
-*Concept · 16 november 2026, bijgewerkt op 30 november 2026 · eerste versie, nog te toetsen met de poortwachters en het team*
+*Concept · 16 november 2026, bijgewerkt op 30 november, 2 december en 16 december 2026 · eerste versie, nog te toetsen met de poortwachters en het team*
 
 Deze documentatie is er ook als één bestand, dat makkelijk te delen is als bijlage: [CEDA-metrolijn.html](CEDA-metrolijn.html). Download het bestand en open het in een browser.
 
@@ -43,7 +43,7 @@ De uitkomsten van een poort zijn door, terug, zijspoor, samenvoegen met iets wat
 
 | Poort | Wie beslist | Stand |
 |---|---|---|
-| Poort 1, van Signaal naar Verkenning | De coördinator en het teamlid dat het signaal ophaalde, na de maandelijkse weging met de poortwachter Signaal | Uit het gesprek van 16 november |
+| Poort 1, van Signaal naar Verkenning | De coördinator besluit. De poortwachter Signaal en het teamlid dat contact heeft met de indiener bereiden de maandelijkse weging voor | Voorstel uit de review van 3 december; nog te bevestigen met de coördinator |
 | Poort 2, van Verkenning naar MVP | Het CEDA-team beslist; wie de verkenning deed, beslist mee | Nog te bevestigen, ook of de instellingen meebeslissen |
 | Poort 3, van MVP naar Beta | De coördinator én SURF; het mandaat bij de instellingen verschilt per project | Nog te bevestigen |
 | Poort 4, van Beta naar Live | Een instelling tekent; de coördinator en SURF beslissen aan de kant van CEDA | Nog te bevestigen |
@@ -57,7 +57,7 @@ Het voorstel is dat de trekker bij CEDA de poort voorbereidt, samen met de portf
 |---|---|---|
 | Indiener | Meestal instelling | Brengt een signaal in. Dat kan ook iemand van Npuls of uit het eigen team zijn |
 | Teamlid | CEDA | Haalt het signaal op en voert het incheckgesprek |
-| Coördinator | CEDA | Bewaakt het belang en de strategie van CEDA; beslist mee bij de eerste poort |
+| Coördinator | CEDA | Bewaakt het belang en de strategie van CEDA; besluit bij de eerste poort |
 | Poortwachter | CEDA | Bewaakt per station de werkvraag en verfijnt de poort |
 | Kartrekker | Instelling | De sponsor bij de instelling: iemand met gewicht en mandaat, met een lijn naar het bestuur. Per instelling is er één sponsor, en dat is de kartrekker |
 | Trekker bij CEDA | CEDA | Eén persoon binnen CEDA die het project draagt. Bereidt de poort voor, samen met de portfolio- en projectmanager. *De naam van deze rol is een voorstel.* Wie de trekker van een project is, staat nu nergens vast. Voorstel: in de kop van het [0.1 Poortdocument](artefacten/0.1%20Poortdocument.md), vanaf poort 2 |
@@ -67,13 +67,13 @@ Het voorstel is dat de trekker bij CEDA de poort voorbereidt, samen met de portf
 
 Eén persoon kan meer dan één rol hebben.
 
-**Vooruitblik bij de MKM-ontwikkelaar.** De kwartiermaker van de metrolijn verwacht dat MKM op termijn veel van het werk rond de poorten kan doen. Denkbaar is zelfs een agent per poort, die het station ervoor begeleidt samen met de trekker bij CEDA en de andere teamleden. Dit is een beeld dat nog ontwikkeld moet worden: er is niets van gebouwd of afgesproken. In hoe het team nu al werkt, is er volgens de kwartiermaker wel al iets van te zien. Zo bekeken is de hele metrolijn ook te lezen als een briefing voor MKM: wat er per station en per poort gevraagd wordt, is wat MKM zou moeten kunnen lezen en ondersteunen. Zie ook [Skills bij de metrolijn](skills/Skills%20%28concept%29.md).
+**Vooruitblik bij de MKM-ontwikkelaar.** De kwartiermaker van de metrolijn verwacht dat MKM op termijn veel van het werk rond de poorten kan doen. Denkbaar is zelfs een agent per poort, die het station ervoor begeleidt samen met de trekker bij CEDA en de andere teamleden. Dit is een beeld dat nog ontwikkeld moet worden: van zo'n agent per poort is niets gebouwd of afgesproken. Wel staan sinds december de eerste skills voor de metrolijn in de ceda-wiki. In hoe het team nu al werkt, is er volgens de kwartiermaker wel al iets van te zien. Zo bekeken is de hele metrolijn ook te lezen als een briefing voor MKM: wat er per station en per poort gevraagd wordt, is wat MKM zou moeten kunnen lezen en ondersteunen. Zie ook [Skills bij de metrolijn](skills/Skills%20%28concept%29.md).
 
 ## Hoe de metrolijn verandert
 
 *Voorstel.* De metrolijn is een eerste versie. Een deel komt uit de gesprekken met het team en staat er als afspraak. Een deel is een voorstel, en een deel is nog open. Elke pagina eindigt daarom met wat een voorstel is en wat nog open staat.
 
-Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet werkt, kan dat inbrengen als issue op het CEDA Board of als pull request op de pagina zelf. De poortwachter van het station kijkt mee. Een stap bewust overslaan mag, met een reden erbij. Komt dezelfde reden vaak terug, dan is dat een aanleiding om de pagina aan te passen. Een vast moment om de hele lijn te herzien is nog niet afgesproken. Wie de werkwijze beheert na december 2026 is ook nog niet afgesproken.
+Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet werkt, kan dat inbrengen als issue op het CEDA Board of als pull request op de pagina zelf. De poortwachter van het station kijkt mee. Een stap bewust overslaan mag, met een reden erbij. Komt dezelfde reden vaak terug, dan is dat een aanleiding om de pagina aan te passen. Een vast moment om de hele lijn te herzien is nog niet afgesproken. Wie de werkwijze beheert na december 2026 is ook nog niet afgesproken. Wat er volgens de kwartiermaker van de metrolijn in 2027 nodig is, staat in het [Advies 2027](05%20Advies%202027.md).
 
 Een suggestie uit de review: af en toe met het team nalopen of elk product op het goede station staat. Is het team het daar niet over eens, dan is de vraag of de plaatsing niet klopt of de metrolijn.
 
@@ -101,6 +101,7 @@ Wat er sinds de eerste versie is veranderd, en waarom, staat in [Wijzigingen](04
 - [Waar de metrolijn op voortbouwt](03%20Waar%20de%20metrolijn%20op%20voortbouwt.md)
 - [Begrippen](02%20Begrippen.md)
 - [Wijzigingen](04%20Wijzigingen.md)
+- [Advies 2027](05%20Advies%202027.md)
 - Stations
   - [1 Signaal](stations/1%20Signaal.md)
   - [2 Verkenning](stations/2%20Verkenning.md)

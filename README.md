@@ -8,7 +8,7 @@ Werkrepo voor het ontwerp van de innovatiefunnel voor het domein AI & Data: duid
 |---|---|---|
 | Fase 1, sensemaking | juli tot september | Afgerond. Negen gesprekken en een synthese |
 | Fase 2, vormmaking | oktober tot november | Eerste versie van de metrolijn staat er sinds 30 november en is in review. Werksessie met het team op 22 oktober; poorten doorgelopen met de coördinator op 2 november; gesprekken met de vier poortwachters op 16 en 18 november |
-| Fase 3, praktijktoets en rapport | november tot december | Review van de eerste versie in december; werksessie met het team op 17 december |
+| Fase 3, praktijktoets en rapport | november tot december | Reviewgesprekken op 2 en 3 december, verwerkt op 2 en 16 december. Werksessie met het team op 17 december. Het advies voor 2027 staat erbij |
 
 Na de werksessie is de metrolijn uitgebreid naar drie lijnen: instrumentarium (de tools), standaarden (datamodellen en conventies) en sectorvoorziening (borging en beheer, ook na Npuls). Dat wordt in fase 2 verder uitgewerkt.
 
@@ -18,6 +18,8 @@ Na de werksessie is de metrolijn uitgebreid naar drie lijnen: instrumentarium (d
 |---|---|
 | **De metrolijn, eerste versie** | [metrolijn/00 De metrolijn.md](metrolijn/00%20De%20metrolijn.md), of als één bestand: [metrolijn/CEDA-metrolijn.html](metrolijn/CEDA-metrolijn.html) (downloaden en in een browser openen) |
 | De controlevragen per poort en de procesplaat | [metrolijn/01 Controlevragen per poort.md](metrolijn/01%20Controlevragen%20per%20poort.md) |
+| Wat er sinds de eerste versie is veranderd | [metrolijn/04 Wijzigingen.md](metrolijn/04%20Wijzigingen.md) |
+| Advies voor 2027 | [metrolijn/05 Advies 2027.md](metrolijn/05%20Advies%202027.md) |
 | De opdracht | [opdrachtomschrijving.md](opdrachtomschrijving.md) |
 | Het plan, zoals afgesproken in juli | [plan/plan-van-aanpak.md](plan/plan-van-aanpak.md) |
 | Wie we spraken in fase 1 | [plan/interviewlijst-fase-1.md](plan/interviewlijst-fase-1.md) |
