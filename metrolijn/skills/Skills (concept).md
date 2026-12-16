@@ -57,5 +57,5 @@ In de ceda-wiki staat een kopie van de metrolijn met de stand van 30 november. D
 - Eén bron voor de werkwijze. De metrolijn staat nu op twee plekken: in deze documentatie en als kopie in de ceda-wiki. Welke de bron is en hoe de andere wordt bijgewerkt, is niet afgesproken.
 - Twee overzichten van de lijn: één uit de repository's (de app) en één uit de pagina's van de wiki die een mens heeft bevestigd. Hoe die zich tot elkaar verhouden, is nog niet besproken.
 - De rol trekker bij CEDA bleek bij de eerste test lastig in te vullen bij een project dat CEDA zonder vraag van een instelling begon.
-- Hoe het team omgaat met gegenereerde documenten. Het plan is dat het team daarover in december een groepsbesluit neemt.
+- Hoe het team omgaat met gegenereerde documenten. Het voornemen van de kwartiermaker om dit in december als groepsbesluit voor te leggen, is niet uitgevoerd: het is als open punt overgedragen.
 - Of het overzicht van de portefeuille ook voor de coördinator en voor SURF bruikbaar wordt, in hun eigen taal.

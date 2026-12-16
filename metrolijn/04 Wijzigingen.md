@@ -8,6 +8,7 @@ Elke regel zegt wat er veranderde, op welke pagina, en waar de wijziging vandaan
 
 | Wat | Waar | Aanleiding | Stand |
 |---|---|---|---|
+| Het groepsbesluit over gegenereerde documenten staat er nu als open punt | [3.3 Beslisdocumenten](artefacten/3.3%20Beslisdocumenten.md), [Skills](skills/Skills%20%28concept%29.md) | Het was een voornemen van de kwartiermaker uit een gesprek op 18 november, geen afspraak van het team | Open punt, overgedragen |
 | Controlevraag 1 bij poort 1 heet nu Behoefte in plaats van Probleem | [1 Signaal](stations/1%20Signaal.md), [Controlevragen per poort](01%20Controlevragen%20per%20poort.md), [1.4 Signaalweging](processen/1.4%20Signaalweging.md), de procesplaat | Review door de poortwachter Signaal op 3 december: een indiener heeft niet altijd een probleem, en het team vraagt al naar behoeften | Voorstel. In de velden van de 1.1 Signaalnotatie en de 1.2 Signaallijst staat nog probleem |
 | De zijspoorherziening is elk kwartaal in plaats van elk halfjaar | [1.5 Zijspoorherziening](processen/1.5%20Zijspoorherziening.md), [1 Signaal](stations/1%20Signaal.md) | Review door de poortwachter Signaal: een halfjaar is te lang | Voorstel; wat dit betekent voor stap 4 Opruimen is open |
 | Bij poort 1 zijn voorbereiden en besluiten gescheiden: de poortwachter Signaal en het teamlid bereiden voor, de coördinator besluit | [1 Signaal](stations/1%20Signaal.md), [1.4 Signaalweging](processen/1.4%20Signaalweging.md), [De metrolijn](00%20De%20metrolijn.md) | Review door de poortwachter Signaal | Voorstel, nog te bevestigen met de coördinator |
