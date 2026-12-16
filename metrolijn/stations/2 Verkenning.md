@@ -1,6 +1,6 @@
 # 2 Verkenning
 
-*Concept · bijgewerkt op 30 november 2026 met controlevragen · werkvraag: is een MVP de investering waard?*
+*Concept · bijgewerkt op 30 november 2026 met controlevragen en op 2 december 2026 na de reviews · werkvraag: is een MVP de investering waard?*
 
 In Verkenning wordt een signaal een project. Er komt een team aan beide kanten, de instellingen leveren mensen en data, en CEDA gaat uren investeren. Het resultaat van Verkenning is geen MVP, maar het onderbouwde besluit om er een te bouwen, of niet. Er wordt nog niets gebouwd.
 

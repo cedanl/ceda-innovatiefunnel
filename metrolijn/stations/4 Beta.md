@@ -35,7 +35,7 @@ Vóór de poort liggen de gereedheidstoets, het beheerhandboek en een concept va
 
 - **Wie zegt ja.** Een instelling tekent dat het product live kan en neemt het in beheer. De coördinator en SURF beslissen aan de kant van CEDA. *Nog te bevestigen.* Op 2 november sprak de coördinator van twee sleutels: de handtekening van een instelling, en daarna het besluit van CEDA of het extra tijd investeert in punten die nog ontbreken.
 - **Uitkomsten.** Door naar Live, terug voor meer iteraties, zijspoor, of stoppen.
-- **Bij een nee van een instelling.** Een nee is waardevolle feedback. Doorvragen helpt: is er iets verkeerd gebouwd, is er een beter alternatief, is er geen vraag of geen budget?
+- **Bij een nee van een instelling.** Van een nee valt te leren. Doorvragen helpt: is er iets verkeerd gebouwd, is er een beter alternatief, is er geen vraag of geen budget?
 - **Vastleggen.** In het [0.1 Poortdocument](../artefacten/0.1%20Poortdocument.md).
 
 ## Artefacten en processen onder de controlevragen

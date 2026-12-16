@@ -1,6 +1,6 @@
 # Begrippen
 
-*Concept · 30 november 2026 · korte uitleg van woorden die in de metrolijn voorkomen · aan te vullen door het team*
+*Concept · 30 november 2026, bijgewerkt op 16 december 2026 · korte uitleg van woorden die in de metrolijn voorkomen · aan te vullen door het team*
 
 | Begrip | Uitleg |
 |---|---|
@@ -15,7 +15,8 @@
 | How Do You Do's | Een terugkerend moment van het team waar onder meer interne demo's plaatsvinden |
 | MKM | Mutual knowledge management: projectdocumentatie in Git die mens en machine allebei lezen |
 | MKM-ontwikkelaar | Voorgestelde rol bij CEDA: bouwt en onderhoudt MKM en de skills en agents die daarop werken |
-| Skill | Een instructie waarmee een AI-agent een vaste taak uitvoert, zoals een repository lezen en een eerste versie van een artefact opstellen. De skills van de metrolijn zijn nog niet gebouwd |
+| Skill | Een instructie waarmee een AI-agent een vaste taak uitvoert, zoals een repository lezen en een eerste versie van een artefact opstellen. De eerste skills staan sinds december in de ceda-wiki; zie [Skills bij de metrolijn](skills/Skills%20%28concept%29.md) |
+| Ceda-wiki | De repository waarin het team de projectdocumentatie langs de metrolijn bijhoudt, met de skills die daarbij horen. De eerste toepassing van MKM bij CEDA |
 | Trekker bij CEDA | De ene persoon binnen CEDA die een project draagt en de poort voorbereidt. Niet te verwarren met de kartrekker, die bij de instelling zit |
 | Kartrekker | De sponsor bij de instelling: iemand met gewicht en mandaat, met een lijn naar het bestuur. Per instelling is er één |
 | Verbinder bij CEDA | Iemand bij CEDA die niet programmeert en het project verbindt: organiseren, uitnodigen, het contact met de instelling. Vervangt de projectleider uit de eerste versie |

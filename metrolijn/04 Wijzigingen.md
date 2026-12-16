@@ -4,6 +4,19 @@
 
 Elke regel zegt wat er veranderde, op welke pagina, en waar de wijziging vandaan komt. De kolom Stand zegt of de wijziging is besproken met het team, of nog een voorstel is.
 
+## 16 december 2026
+
+| Wat | Waar | Aanleiding | Stand |
+|---|---|---|---|
+| Controlevraag 1 bij poort 1 heet nu Behoefte in plaats van Probleem | [1 Signaal](stations/1%20Signaal.md), [Controlevragen per poort](01%20Controlevragen%20per%20poort.md), [1.4 Signaalweging](processen/1.4%20Signaalweging.md), de procesplaat | Review door de poortwachter Signaal op 3 december: een indiener heeft niet altijd een probleem, en het team vraagt al naar behoeften | Voorstel. In de velden van de 1.1 Signaalnotatie en de 1.2 Signaallijst staat nog probleem |
+| De zijspoorherziening is elk kwartaal in plaats van elk halfjaar | [1.5 Zijspoorherziening](processen/1.5%20Zijspoorherziening.md), [1 Signaal](stations/1%20Signaal.md) | Review door de poortwachter Signaal: een halfjaar is te lang | Voorstel; wat dit betekent voor stap 4 Opruimen is open |
+| Bij poort 1 zijn voorbereiden en besluiten gescheiden: de poortwachter Signaal en het teamlid bereiden voor, de coördinator besluit | [1 Signaal](stations/1%20Signaal.md), [1.4 Signaalweging](processen/1.4%20Signaalweging.md), [De metrolijn](00%20De%20metrolijn.md) | Review door de poortwachter Signaal | Voorstel, nog te bevestigen met de coördinator |
+| Nieuwe sectie Contact met de indiener: vaste momenten waarop de indiener iets hoort | [1 Signaal](stations/1%20Signaal.md) | Voorbehoud van de poortwachter Signaal: voor het contact met indieners is niets geregeld, ook niet als een signaal niet wordt opgepakt | Voorstel van de kwartiermaker; wie het doet is open |
+| Open punten toegevoegd bij 1 Signaal: de datacomponent komt vaak van het team en niet van de indiener, en andere namen voor de overgangen | [1 Signaal](stations/1%20Signaal.md) | Review door de poortwachter Signaal | Open |
+| De pagina Skills beschrijft de skills die in de ceda-wiki zijn gebouwd, en dat de proef met het overzicht is uitgewerkt tot een app | [Skills](skills/Skills%20%28concept%29.md), [Begrippen](02%20Begrippen.md), [De metrolijn](00%20De%20metrolijn.md) | De MKM-ontwikkelaar bouwde in december de ceda-wiki met de eerste skills | Feitelijk, stand 14 december; de skills zijn op één project getest |
+| Nieuwe pagina Advies 2027 | [Advies 2027](05%20Advies%202027.md) | Oplevering van de eerste versie | Advies van de kwartiermaker; niets ervan is afgesproken |
+| Leesronde over alle pagina's: datums in de kopregels bijgewerkt, het 1.3 Initiatiedocument gelijkgetrokken met het voorstel voor poort 1, en enkele zinnen eenvoudiger geformuleerd | Alle pagina's | Controle vóór de oplevering | Geen inhoudelijke wijziging |
+
 ## 2 december 2026
 
 | Wat | Waar | Aanleiding | Stand |

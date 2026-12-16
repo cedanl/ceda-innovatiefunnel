@@ -12,7 +12,7 @@
 <rect x="176.0" y="330" width="176" height="150" rx="10" fill="#fff" stroke="#3D68EC" stroke-width="2"/>
 <text x="264.0" y="354" font-size="12" font-weight="700" fill="#3D68EC" text-anchor="middle" letter-spacing="2.5">POORT 1</text>
 <rect x="190.0" y="366" width="148" height="30" rx="15" fill="#EEF2FE"/>
-<text x="264.0" y="386.5" font-size="16" font-weight="700" fill="#111111" text-anchor="middle">Probleem</text>
+<text x="264.0" y="386.5" font-size="16" font-weight="700" fill="#111111" text-anchor="middle">Behoefte</text>
 <rect x="190.0" y="402" width="148" height="30" rx="15" fill="#EEF2FE"/>
 <text x="264.0" y="422.5" font-size="16" font-weight="700" fill="#111111" text-anchor="middle">Plek</text>
 <rect x="190.0" y="438" width="148" height="30" rx="15" fill="#EEF2FE"/>
