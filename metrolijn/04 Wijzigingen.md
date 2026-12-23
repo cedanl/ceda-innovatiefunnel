@@ -4,6 +4,23 @@
 
 Elke regel zegt wat er veranderde, op welke pagina, en waar de wijziging vandaan komt. De kolom Stand zegt of de wijziging is besproken met het team, of nog een voorstel is.
 
+## 23 december 2026
+
+Verwerking van de teamdag van 17 december en afronding van de opdracht van de kwartiermaker.
+
+| Wat | Waar | Aanleiding | Stand |
+|---|---|---|---|
+| Op 17 december is de eerste versie opgeleverd op de teamdag. Teamleden plaatsten daarna eigen projecten via de ceda-wiki op de lijn | [Overdracht](06%20Overdracht.md) | Teamdag van 17 december | Feitelijk. Er is nog geen poortbesluit genomen met de vorm uit de metrolijn |
+| Nieuwe pagina Overdracht: wat de opdracht vroeg, wat er ligt, wat anders liep en aan wie het werk wordt overgedragen | [Overdracht](06%20Overdracht.md) | Einde van de opdracht op 31 december 2026 | Concept van de kwartiermaker; enkele plekken zijn nog na te gaan |
+| Nieuwe pagina Open punten na de teamdag | [Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md) | Teamdag van 17 december | Lijst van de kwartiermaker; geen besluiten |
+| Bij controlevraag 2 Data van poort 2 staat het voorstel om erbij te zetten wie met eigenaar wordt bedoeld | [2 Verkenning](stations/2%20Verkenning.md), [Controlevragen per poort](01%20Controlevragen%20per%20poort.md) | Terugkoppeling na de teamdag, waarbij de vraag bij een lopend project als proef is beantwoord | Voorstel. De formulering van de vraag zelf is niet gewijzigd |
+| Op 2 Verkenning staat nu dat het reviewgesprek over dit station niet heeft plaatsgevonden | [2 Verkenning](stations/2%20Verkenning.md) | De kopregel kon lezen alsof de review was gedaan | Feitelijk |
+| De rollen curator en hoeder zijn toegevoegd | [De metrolijn](00%20De%20metrolijn.md), [Begrippen](02%20Begrippen.md) | De ceda-wiki en de teamdag gebruiken beide woorden | De hoeder is de portfolio- en projectmanager. De uitleg van curator is afgeleid uit de wiki en de teamdag. De twee rollen kunnen bij één persoon liggen; dat is nog te organiseren |
+| De termen poort, station en fase zijn toegelicht. Het omdraaien van poort en station is niet verwerkt | [Begrippen](02%20Begrippen.md) | Review door de coördinator op 2 december en de teamdag | Voorstel |
+| Waar stond dat het beheer van de werkwijze na december 2026 niet is belegd, staat nu de hoeder: de portfolio- en projectmanager, in samenwerking met de coördinator en de MKM-ontwikkelaar | [De metrolijn](00%20De%20metrolijn.md), [Advies 2027](05%20Advies%202027.md) | Teamdag van 17 december en de afronding van de opdracht | Hoeveel tijd ervoor is, is nog niet uitgewerkt |
+| Het Advies 2027 is aangevuld met wat de teamdag toevoegt, met de aanbeveling om de ceda-wiki als bron van de werkwijze te kiezen, en met de drie lijnen als punt onder Verder uitwerken | [Advies 2027](05%20Advies%202027.md) | Teamdag van 17 december | Advies van de kwartiermaker; niets ervan is afgesproken |
+| De README is bijgewerkt: de status, de drie lijnen, de leeswijzer en bij wie je terechtkunt na 31 december | README van deze repository | Einde van de opdracht | |
+
 ## 16 december 2026
 
 | Wat | Waar | Aanleiding | Stand |

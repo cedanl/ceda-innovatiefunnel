@@ -1,6 +1,6 @@
 # Controlevragen per poort
 
-*Concept · 30 november 2026, bijgewerkt op 16 december 2026 · hoort bij [00 De metrolijn](00%20De%20metrolijn.md) · voorstel, nog te toetsen met de poortwachters en het team*
+*Concept · 30 november 2026, bijgewerkt op 16 december en 23 december 2026 · hoort bij [00 De metrolijn](00%20De%20metrolijn.md) · voorstel, nog te toetsen met de poortwachters en het team*
 
 Wie het huis verlaat, checkt drie dingen: telefoon, portemonnee, sleutels. Het beeld komt van de internetmeme phone, wallet, keys ([het liedje](https://www.youtube.com/watch?v=e9N6_Tj9u2U)). In deze versie heeft elke poort van de metrolijn op dezelfde manier drie dingen die er moeten zijn voordat een project doorgaat. Bij elk ding hoort één controlevraag. Een vraag mag meerdere zaken bevatten. Het oordeel zelf blijft de werkvraag van het station, en dat oordeel is van mensen.
 
@@ -30,6 +30,8 @@ De drie controlevragen zijn de punt van een piramide. Daaronder kunnen veel arte
 | 6 Beheer | Enkele opmerkingen uit het gesprek van 2 november en de werksessie. Bijna alles is een voorstel. |
 
 De eerste versie is op 2 en 3 december besproken met de coördinator en met de poortwachters Signaal, MVP en Beta. Wat daaruit is verwerkt, staat in [Wijzigingen](04%20Wijzigingen.md). Voor 2 Verkenning staat het reviewgesprek nog open.
+
+Rond de teamdag van 17 december zijn de controlevragen van de eerstvolgende poort in vier terugkoppelingen bij drie lopende projecten als proef beantwoord, via de ceda-wiki. Er is nog geen poortbesluit mee genomen. Uit die terugkoppeling kwam één verfijning: bij controlevraag 2 Data van poort 2 was niet duidelijk wie met eigenaar wordt bedoeld (zie [2 Verkenning](stations/2%20Verkenning.md), Open punten).
 
 ## Het besluit bij elke poort
 
