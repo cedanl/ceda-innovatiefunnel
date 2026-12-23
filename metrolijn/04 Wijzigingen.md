@@ -18,7 +18,7 @@ Verwerking van de teamdag van 17 december en afronding van de opdracht van de kw
 | De rollen curator en hoeder zijn toegevoegd | [De metrolijn](00%20De%20metrolijn.md), [Begrippen](02%20Begrippen.md) | De ceda-wiki en de teamdag gebruiken beide woorden | De hoeder is de portfolio- en projectmanager. De uitleg van curator is afgeleid uit de wiki en de teamdag. De twee rollen kunnen bij één persoon liggen; dat is nog te organiseren |
 | De termen poort, station en fase zijn toegelicht. Het omdraaien van poort en station is niet verwerkt | [Begrippen](02%20Begrippen.md) | Review door de coördinator op 2 december en de teamdag | Voorstel |
 | Waar stond dat het beheer van de werkwijze na december 2026 niet is belegd, staat nu de hoeder: de portfolio- en projectmanager, in samenwerking met de coördinator en de MKM-ontwikkelaar | [De metrolijn](00%20De%20metrolijn.md), [Advies 2027](05%20Advies%202027.md) | Teamdag van 17 december en de afronding van de opdracht | Hoeveel tijd ervoor is, is nog niet uitgewerkt |
-| Het Advies 2027 is aangevuld met wat de teamdag toevoegt, en met de drie lijnen als punt onder Verder uitwerken | [Advies 2027](05%20Advies%202027.md) | Teamdag van 17 december | Advies van de kwartiermaker; niets ervan is afgesproken |
+| Het Advies 2027 is aangevuld met wat de teamdag toevoegt, met de aanbeveling om de ceda-wiki als bron van de werkwijze te kiezen, en met de drie lijnen als punt onder Verder uitwerken | [Advies 2027](05%20Advies%202027.md) | Teamdag van 17 december | Advies van de kwartiermaker; niets ervan is afgesproken |
 | De README is bijgewerkt: de status, de drie lijnen, de leeswijzer en bij wie je terechtkunt na 31 december | README van deze repository | Einde van de opdracht | |
 
 ## 16 december 2026

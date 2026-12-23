@@ -58,7 +58,7 @@ Het plan noemde het rapport de vastlegging en beschreef het resultaat als een fu
 Ter overweging, in deze volgorde:
 
 1. Eén echt poortbesluit nemen met het format, bij een project dat er dichtbij is. Dat is de toets die het plan voorzag en die nog niet is gedaan.
-2. Afspreken welke plek de bron van de werkwijze is: deze repository of de ceda-wiki.
+2. Afspreken welke plek de bron van de werkwijze is: deze repository of de ceda-wiki. De aanbeveling van de kwartiermaker is de ceda-wiki, met deze repository als de opgeleverde eerste versie (zie [05 Advies 2027](05%20Advies%202027.md), Eén bron voor de werkwijze).
 3. De poortwachters voor 2027 bevestigen, en een poortwachter vragen voor poort 5.
 4. De reviews van station 2 Verkenning, station 5 Live en station 6 Beheer doen.
 5. De overige lopende projecten op hun station plaatsen, zodat het overzicht compleet is.
