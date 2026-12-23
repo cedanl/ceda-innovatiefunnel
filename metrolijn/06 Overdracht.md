@@ -30,7 +30,7 @@ Het plan noemde het rapport de vastlegging en beschreef het resultaat als een fu
 
 ## Wat anders liep dan gepland
 
-- **Fase 1.** Er zijn negen gesprekken gevoerd, waar het plan er maximaal twaalf noemde.
+- **Fase 1.** Er zijn negen gesprekken gevoerd, waar het plan er maximaal twaalf noemde. Het retrospectief is gedaan in de werksessie.
 - **Fase 2.** Het plan voorzag twee sessies met het team. Het werd één werksessie op 22 oktober, gevolgd door een gesprek met de coördinator over de poorten en gesprekken met vier poortwachters. De naam metrolijn komt van een beeld dat de coördinator eerder gebruikte.
 - **Controlevragen.** De drie controlevragen per poort stonden niet in het plan. Ze kwamen eind november als kern boven op de artefacten en processen per station.
 - **MKM en de ceda-wiki.** Het plan zei "geen nieuw systeem". In december is de metrolijn toch in een wiki met skills gezet, door een teamlid en op de manier waarop het team al werkt. Daardoor is de praktijktoets van 17 december vooral een toets van de instap geworden: lukt het om een project met de skills op een station te plaatsen. De toets op een echt poortbesluit staat nog open.
