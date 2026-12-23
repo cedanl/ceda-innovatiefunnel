@@ -66,10 +66,10 @@ Ter overweging, in deze volgorde:
 
 De bredere overwegingen staan in [05 Advies 2027](05%20Advies%202027.md). De losse open punten na de teamdag staan in [07 Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md) en in de issues van de ceda-wiki.
 
-## Wat de kwartiermaker nog doet tot 31 december 2026
+## Wat de kwartiermaker nog doet
 
 - De terugkoppeling van de teamdag is op 23 december in de metrolijn verwerkt, voor zover het om kleine aanpassingen ging. Het logboek en het advies voor 2027 zijn bijgewerkt (zie [Wijzigingen](04%20Wijzigingen.md)).
 - De aanpassingen aan de metrolijnpagina's als voorstel aan de curator van de ceda-wiki voorleggen, zodat de kopie in de wiki gelijk kan blijven.
-- Deze pagina en de lijst met open punten bespreken met de coördinator, en daarna met de hoeder en de MKM-ontwikkelaar.
+- Deze pagina en de lijst met open punten bespreken met de coördinator, in de eerste week van januari, en daarna met de hoeder en de MKM-ontwikkelaar.
 
-Na 31 december eindigt de opdracht. De kwartiermaker is informeel bereikbaar voor vragen over hoe iets bedoeld is.
+De opdracht eindigt op 31 december 2026. Daarna is de kwartiermaker informeel bereikbaar voor vragen over hoe iets bedoeld is.
