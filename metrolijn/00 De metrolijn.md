@@ -1,6 +1,6 @@
 # De CEDA-metrolijn
 
-*Concept · 16 november 2026, bijgewerkt op 30 november, 2 december en 16 december 2026 · eerste versie, nog te toetsen met de poortwachters en het team*
+*Concept · 16 november 2026, bijgewerkt op 30 november, 2 december, 16 december en 23 december 2026 · eerste versie, nog te toetsen met de poortwachters en het team*
 
 Deze documentatie is er ook als één bestand, dat makkelijk te delen is als bijlage: [CEDA-metrolijn.html](CEDA-metrolijn.html). Download het bestand en open het in een browser.
 
@@ -64,6 +64,8 @@ Het voorstel is dat de trekker bij CEDA de poort voorbereidt, samen met de portf
 | Verbinder bij CEDA | CEDA | *Nieuwe rol, ingebracht door de coördinator op 2 december.* Iemand die niet programmeert en het project verbindt: organiseren, uitnodigen, het contact met de instelling, en het projectmatige deel vastleggen in GitHub. De reden: wie bouwt, wil eerst iets af hebben voordat er georganiseerd wordt. De verbinder vervangt de projectleider uit de eerste versie. *Nog te bevestigen: of de verbinder naast de trekker komt of in plaats daarvan* |
 | Portfolio- en projectmanager | CEDA | *Nieuwe rol; de taken zijn een voorstel.* Houdt het overzicht over de projecten op de lijn, bereidt de poorten voor samen met de trekker bij CEDA, en doet het werk rond de poorten dat buiten de code ligt, zoals het gesprek met de instelling |
 | MKM-ontwikkelaar | CEDA | *Nieuwe rol; een voorstel.* Bouwt en onderhoudt MKM, de projectdocumentatie in Git die mens en machine allebei lezen, en de skills en agents die daarop werken |
+| Curator | CEDA | *Rol uit de ceda-wiki.* Leest invoer na voordat die in de wiki wordt samengevoegd. De pagina's van de metrolijn in de wiki worden alleen via de curator aangepast. Wie de rol heeft, en of het nalezen een vaste stap wordt, is nog niet belegd |
+| Hoeder van de metrolijn en MKM | CEDA | *Nieuwe rol sinds december 2026.* De portfolio- en projectmanager is de hoeder. De hoeder onderhoudt de metrolijn: terugkoppeling verwerken, de pagina's bijhouden, de metrolijn verbinden binnen en buiten het team en zorgen voor de rituelen. De hoeder begeleidt ook het verdere leertraject rond MKM, de integratie in het werk van het team, in samenwerking met de coördinator en de MKM-ontwikkelaar. De hoeder en de curator kunnen dezelfde persoon zijn; dat is nog te organiseren |
 
 Eén persoon kan meer dan één rol hebben.
 
@@ -73,7 +75,7 @@ Eén persoon kan meer dan één rol hebben.
 
 *Voorstel.* De metrolijn is een eerste versie. Een deel komt uit de gesprekken met het team en staat er als afspraak. Een deel is een voorstel, en een deel is nog open. Elke pagina eindigt daarom met wat een voorstel is en wat nog open staat.
 
-Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet werkt, kan dat inbrengen als issue op het CEDA Board of als pull request op de pagina zelf. De poortwachter van het station kijkt mee. Een stap bewust overslaan mag, met een reden erbij. Komt dezelfde reden vaak terug, dan is dat een aanleiding om de pagina aan te passen. Een vast moment om de hele lijn te herzien is nog niet afgesproken. Wie de werkwijze beheert na december 2026 is ook nog niet afgesproken. Wat er volgens de kwartiermaker van de metrolijn in 2027 nodig is, staat in het [Advies 2027](05%20Advies%202027.md).
+Wie in de praktijk merkt dat een station, een controlevraag of een artefact niet werkt, kan dat inbrengen als issue op het CEDA Board of als pull request op de pagina zelf. De poortwachter van het station kijkt mee. Een stap bewust overslaan mag, met een reden erbij. Komt dezelfde reden vaak terug, dan is dat een aanleiding om de pagina aan te passen. Een vast moment om de hele lijn te herzien is nog niet afgesproken. Na december 2026 onderhoudt de hoeder de werkwijze: de portfolio- en projectmanager, in samenwerking met de coördinator en de MKM-ontwikkelaar. Hoeveel tijd ervoor is, is nog niet uitgewerkt. Wat er bij het einde van de opdracht ligt en wat nog open staat, staat in [Overdracht](06%20Overdracht.md) en [Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md). Wat er volgens de kwartiermaker van de metrolijn in 2027 nodig is, staat in het [Advies 2027](05%20Advies%202027.md).
 
 Een suggestie uit de review: af en toe met het team nalopen of elk product op het goede station staat. Is het team het daar niet over eens, dan is de vraag of de plaatsing niet klopt of de metrolijn.
 
@@ -90,7 +92,8 @@ Wat er sinds de eerste versie is veranderd, en waarom, staat in [Wijzigingen](04
 - De rollen bij CEDA rond een project: de trekker, de verbinder en de portfolio- en projectmanager. Welke rollen blijven, en welke samenvallen.
 - Wie namens SURF meebeslist bij poort 3 en poort 4.
 - Wat er na de uitkomst terug of zijspoor gebeurt bij de poorten na poort 1. De [1.5 Zijspoorherziening](processen/1.5%20Zijspoorherziening.md) gaat alleen over signalen.
-- Wie de werkwijze beheert na december 2026.
+- Hoeveel tijd de hoeder voor de rol heeft, en of de hoeder ook de curator van de ceda-wiki wordt.
+- Welke plek de bron van de werkwijze is: deze repository of de ceda-wiki.
 - Of er een limiet geldt voor het aantal producten per station. Dat raakt controlevraag 3 Ruimte bij poort 1.
 - De precieze plek van het overzicht van lopende projecten op [github.com/cedanl](https://github.com/cedanl). Dat overzicht is bij poort 1 nodig.
 - De antwoorden die volgens de controlevragen in de repository staan, zijn nog niet bij een echte repository getoetst.
@@ -102,6 +105,8 @@ Wat er sinds de eerste versie is veranderd, en waarom, staat in [Wijzigingen](04
 - [Begrippen](02%20Begrippen.md)
 - [Wijzigingen](04%20Wijzigingen.md)
 - [Advies 2027](05%20Advies%202027.md)
+- [Overdracht](06%20Overdracht.md)
+- [Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md)
 - Stations
   - [1 Signaal](stations/1%20Signaal.md)
   - [2 Verkenning](stations/2%20Verkenning.md)

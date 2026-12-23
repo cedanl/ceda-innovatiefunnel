@@ -1,6 +1,6 @@
 # 2 Verkenning
 
-*Concept · bijgewerkt op 30 november 2026 met controlevragen en op 2 december 2026 na de reviews · werkvraag: is een MVP de investering waard?*
+*Concept · bijgewerkt op 30 november 2026 met controlevragen, op 2 december 2026 na de reviews van de andere stations, en op 23 december 2026 · het reviewgesprek over dit station zelf heeft nog niet plaatsgevonden · werkvraag: is een MVP de investering waard?*
 
 In Verkenning wordt een signaal een project. Er komt een team aan beide kanten, de instellingen leveren mensen en data, en CEDA gaat uren investeren. Het resultaat van Verkenning is geen MVP, maar het onderbouwde besluit om er een te bouwen, of niet. Er wordt nog niets gebouwd.
 
@@ -20,7 +20,7 @@ De drie dingen bij poort 2 (voorstel): **voorstel, data, kartrekker.**
 | | Controlevraag | Waar staat het antwoord | Wat als ja telt (voorstel) | Hoe het antwoord er komt |
 |---|---|---|---|---|
 | 1 Voorstel | Wat bouwen we, voor wie, en wat moet de MVP laten zien? | In het [2.1 Verkencanvas](../artefacten/2.1%20Verkencanvas.md) | Er ligt een voorstel voor de MVP: wat, voor wie, en welke aanname de MVP toetst. Het past in de bestaande architectuur en datastromen, en botst niet met eisen van de instellingen. | In de verkensessie, samen met de instellingen |
-| 2 Data | Is de data er, en wie is eigenaar? | In het [2.1 Verkencanvas](../artefacten/2.1%20Verkencanvas.md), aangevuld met uitzoekwerk | Bekend is of de data beschikbaar is, wanneer wel en wanneer niet, en wie op dat moment eigenaar is. | In gesprekken en uitzoekwerk na de verkensessie |
+| 2 Data | Is de data er, en wie is eigenaar? | In het [2.1 Verkencanvas](../artefacten/2.1%20Verkencanvas.md), aangevuld met uitzoekwerk | Bekend is of de data beschikbaar is, wanneer wel en wanneer niet, en wie op dat moment eigenaar is. *Voorstel van 23 december:* erbij zetten wie er met eigenaar wordt bedoeld: de instelling, een persoon of afdeling binnen de instelling, of CEDA. | In gesprekken en uitzoekwerk na de verkensessie |
 | 3 Kartrekker | Wie trekt het bij de instelling, met tijd en toegang tot de data? | Buiten de repository, bij de instelling | Er is een kartrekker met gewicht bij de instelling, met mandaat: tijd, en toegang tot de data. | In het eerste deel van de verkensessie, dat over het team gaat |
 
 ## Het moment
@@ -55,6 +55,8 @@ De poortwachter Verkenning.
 
 ## Open punten
 
+- Dit station is nog niet met de poortwachter Verkenning gereviewd. Het gesprek van begin december ging niet door, door afwezigheid van de poortwachter.
+- Wie met eigenaar van de data wordt bedoeld bij controlevraag 2 Data: de instelling, iemand binnen de instelling, of CEDA. Dit kwam naar voren toen de vraag na de teamdag van 17 december bij een lopend project als proef werd beantwoord.
 - Wie beslist bij poort 2.
 - Wie de verkensessie leidt.
 - Verkenning is volgens de coördinator niet altijd nodig. Bij de instroomprognose waren de behoefte en de data al bekend. Het is de vraag of het station dan met een reden kan worden overgeslagen, terwijl de drie controlevragen wel worden beantwoord.
