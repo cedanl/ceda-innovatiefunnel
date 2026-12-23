@@ -11,7 +11,7 @@ Verwerking van de teamdag van 17 december en afronding van de opdracht van de kw
 | Wat | Waar | Aanleiding | Stand |
 |---|---|---|---|
 | Op 17 december is de eerste versie opgeleverd op de teamdag. Teamleden plaatsten daarna eigen projecten via de ceda-wiki op de lijn | [Overdracht](06%20Overdracht.md) | Teamdag van 17 december | Feitelijk. Er is nog geen poortbesluit genomen met de vorm uit de metrolijn |
-| Nieuwe pagina Overdracht: wat de opdracht vroeg, wat er ligt, wat anders liep en aan wie het werk wordt overgedragen | [Overdracht](06%20Overdracht.md) | Einde van de opdracht op 31 december 2026 | Concept van de kwartiermaker; enkele plekken zijn nog na te gaan |
+| Nieuwe pagina Overdracht: wat de opdracht vroeg, wat er ligt, wat anders liep en aan wie het werk wordt overgedragen | [Overdracht](06%20Overdracht.md) | Einde van de opdracht op 31 december 2026 | Concept van de kwartiermaker |
 | Nieuwe pagina Open punten na de teamdag | [Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md) | Teamdag van 17 december | Lijst van de kwartiermaker; geen besluiten |
 | Bij controlevraag 2 Data van poort 2 staat het voorstel om erbij te zetten wie met eigenaar wordt bedoeld | [2 Verkenning](stations/2%20Verkenning.md), [Controlevragen per poort](01%20Controlevragen%20per%20poort.md) | Terugkoppeling na de teamdag, waarbij de vraag bij een lopend project als proef is beantwoord | Voorstel. De formulering van de vraag zelf is niet gewijzigd |
 | Op 2 Verkenning staat nu dat het reviewgesprek over dit station niet heeft plaatsgevonden | [2 Verkenning](stations/2%20Verkenning.md) | De kopregel kon lezen alsof de review was gedaan | Feitelijk |

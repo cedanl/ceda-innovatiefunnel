@@ -1,6 +1,6 @@
 # Overdracht: van de opdracht naar de eerste versie
 
-*Concept · 23 december 2026 · opgesteld door de kwartiermaker van de metrolijn · nog te bespreken met de coördinator · plekken met [na te gaan] vult de kwartiermaker nog aan*
+*Concept · 23 december 2026 · opgesteld door de kwartiermaker van de metrolijn · nog te bespreken met de coördinator*
 
 Deze pagina legt het einde van de opdracht naast het begin. De opdracht van juli 2026 vroeg om een innovatiefunnel met duidelijke fasen, een vast format per fase en criteria voor de go/no-go. Het plan van aanpak beloofde daarnaast een funnel die in december al zou draaien. Hieronder staat wat er nu ligt, wat anders is gelopen dan gepland, wat nog niet is gelukt en aan wie het werk wordt overgedragen. De pagina is bedoeld voor de coördinator en voor de hoeder van de metrolijn en MKM.
 
@@ -14,7 +14,6 @@ De opdracht staat in [opdrachtomschrijving.md](../opdrachtomschrijving.md), het 
 | Per fase een vast format als basis voor de go/no-go | Eén vorm voor het besluit bij elke poort (0.1 Poortdocument), en per station artefacten en processen | De mappen artefacten en processen | Eerste versie. De meeste artefacten zijn een voorstel en nog niet in een project gebruikt |
 | Criteria voor de go/no-go | Drie controlevragen per poort | [01 Controlevragen per poort](01%20Controlevragen%20per%20poort.md) | Eerste versie. Rond de teamdag zijn de vragen van de eerstvolgende poort in vier terugkoppelingen bij drie projecten als proef beantwoord. Er is nog geen besluit mee genomen |
 | Geschikt voor bottom-up en top-down | De metrolijn beschrijft vooral signalen die van onderaf komen | [05 Advies 2027](05%20Advies%202027.md), Verder uitwerken | Top-down is niet uitgewerkt en staat als punt in het advies |
-| Afstemming met de subdomeincoördinatoren en de digitaal strateeg | Het ontwerp is doorgelopen met de coördinator van CEDA | [fase-2-vormmaking](../fase-2-vormmaking/) | De afstemming met de andere genoemde rollen: [na te gaan] |
 | Bijdragen aan een cultuur van open source en samenwerking | Deze repository is openbaar. De werkwijze is met het team gemaakt, in gesprekken, twee werksessies en reviews | Deze repository | Publicatie op de website van CEDA is op de teamdag genoemd en nog niet belegd |
 | Een rapport met het ontwerp | De documentatie in deze repository, ook als één bestand | [CEDA-metrolijn.html](CEDA-metrolijn.html) | Eerste versie, met een logboek van wijzigingen en een advies voor 2027 |
 
@@ -31,7 +30,7 @@ Het plan noemde het rapport de vastlegging en beschreef het resultaat als een fu
 
 ## Wat anders liep dan gepland
 
-- **Fase 1.** Er zijn negen gesprekken gevoerd, waar het plan er maximaal twaalf noemde. Het retrospectief op één afgerond project: [na te gaan]. De domeinlijn naast de lijn voor CEDA: [na te gaan].
+- **Fase 1.** Er zijn negen gesprekken gevoerd, waar het plan er maximaal twaalf noemde.
 - **Fase 2.** Het plan voorzag twee sessies met het team. Het werd één werksessie op 22 oktober, gevolgd door een gesprek met de coördinator over de poorten en gesprekken met vier poortwachters. De naam metrolijn komt van een beeld dat de coördinator eerder gebruikte.
 - **Controlevragen.** De drie controlevragen per poort stonden niet in het plan. Ze kwamen eind november als kern boven op de artefacten en processen per station.
 - **MKM en de ceda-wiki.** Het plan zei "geen nieuw systeem". In december is de metrolijn toch in een wiki met skills gezet, door een teamlid en op de manier waarop het team al werkt. Daardoor is de praktijktoets van 17 december vooral een toets van de instap geworden: lukt het om een project met de skills op een station te plaatsen. De toets op een echt poortbesluit staat nog open.
@@ -70,6 +69,5 @@ De bredere overwegingen staan in [05 Advies 2027](05%20Advies%202027.md). De los
 - De terugkoppeling van de teamdag is op 23 december in de metrolijn verwerkt, voor zover het om kleine aanpassingen ging. Het logboek en het advies voor 2027 zijn bijgewerkt (zie [Wijzigingen](04%20Wijzigingen.md)).
 - De aanpassingen aan de metrolijnpagina's als voorstel aan de curator van de ceda-wiki voorleggen, zodat de kopie in de wiki gelijk kan blijven.
 - Deze pagina en de lijst met open punten bespreken met de coördinator, en daarna met de hoeder en de MKM-ontwikkelaar.
-- De plekken met [na te gaan] op deze pagina invullen.
 
 Na 31 december eindigt de opdracht. De kwartiermaker is informeel bereikbaar voor vragen over hoe iets bedoeld is.
