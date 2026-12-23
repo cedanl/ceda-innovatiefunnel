@@ -14,6 +14,7 @@ De opdracht staat in [opdrachtomschrijving.md](../opdrachtomschrijving.md), het 
 | Per fase een vast format als basis voor de go/no-go | Eén vorm voor het besluit bij elke poort (0.1 Poortdocument), en per station artefacten en processen | De mappen artefacten en processen | Eerste versie. De meeste artefacten zijn een voorstel en nog niet in een project gebruikt |
 | Criteria voor de go/no-go | Drie controlevragen per poort | [01 Controlevragen per poort](01%20Controlevragen%20per%20poort.md) | Eerste versie. Rond de teamdag zijn de vragen van de eerstvolgende poort in vier terugkoppelingen bij drie projecten als proef beantwoord. Er is nog geen besluit mee genomen |
 | Geschikt voor bottom-up en top-down | De metrolijn beschrijft vooral signalen die van onderaf komen | [05 Advies 2027](05%20Advies%202027.md), Verder uitwerken | Top-down is niet uitgewerkt en staat als punt in het advies |
+| Afstemming met de subdomeincoördinatoren en de digitaal strateeg | Het ontwerp is doorgelopen met de coördinator van CEDA. De digitaal strateeg deed mee in de werksessie van 22 oktober | [fase-2-vormmaking](../fase-2-vormmaking/) | De afstemming met de subdomeincoördinatoren is niet gedaan. Dat is een actiepunt voor de coördinator of de portfolio- en projectmanager na deze oplevering |
 | Bijdragen aan een cultuur van open source en samenwerking | Deze repository is openbaar. De werkwijze is met het team gemaakt, in gesprekken, twee werksessies en reviews | Deze repository | Publicatie op de website van CEDA is op de teamdag genoemd en nog niet belegd |
 | Een rapport met het ontwerp | De documentatie in deze repository, ook als één bestand | [CEDA-metrolijn.html](CEDA-metrolijn.html) | Eerste versie, met een logboek van wijzigingen en een advies voor 2027 |
 
@@ -30,7 +31,7 @@ Het plan noemde het rapport de vastlegging en beschreef het resultaat als een fu
 
 ## Wat anders liep dan gepland
 
-- **Fase 1.** Er zijn negen gesprekken gevoerd, waar het plan er maximaal twaalf noemde. Het retrospectief is gedaan in de werksessie.
+- **Fase 1.** Er zijn negen gesprekken als interview gevoerd, waar het plan er maximaal twaalf noemde. Daarnaast zijn er gesprekken met de coördinator en de MKM-ontwikkelaar geweest die geen interview waren en wel hebben bijgedragen. Samen komt dat dichter bij het aantal uit het plan. Het retrospectief is gedaan in de werksessie.
 - **Fase 2.** Het plan voorzag twee sessies met het team. Het werd één werksessie op 22 oktober, gevolgd door een gesprek met de coördinator over de poorten en gesprekken met vier poortwachters. De naam metrolijn komt van een beeld dat de coördinator eerder gebruikte.
 - **Controlevragen.** De drie controlevragen per poort stonden niet in het plan. Ze kwamen eind november als kern boven op de artefacten en processen per station.
 - **MKM en de ceda-wiki.** Het plan zei "geen nieuw systeem". In december is de metrolijn toch in een wiki met skills gezet, door een teamlid en op de manier waarop het team al werkt. Daardoor is de praktijktoets van 17 december vooral een toets van de instap geworden: lukt het om een project met de skills op een station te plaatsen. De toets op een echt poortbesluit staat nog open.
@@ -61,6 +62,7 @@ Ter overweging, in deze volgorde:
 3. De poortwachters voor 2027 bevestigen, en een poortwachter vragen voor poort 5.
 4. De reviews van station 2 Verkenning, station 5 Live en station 6 Beheer doen.
 5. De overige lopende projecten op hun station plaatsen, zodat het overzicht compleet is.
+6. Het ontwerp afstemmen met de subdomeincoördinatoren, zoals de opdracht vroeg. Dat is in deze opdracht niet gedaan.
 
 De bredere overwegingen staan in [05 Advies 2027](05%20Advies%202027.md). De losse open punten na de teamdag staan in [07 Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md) en in de issues van de ceda-wiki.
 
