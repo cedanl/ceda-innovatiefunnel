@@ -14,7 +14,7 @@ De opdracht staat in [opdrachtomschrijving.md](../opdrachtomschrijving.md), het 
 | Per fase een vast format als basis voor de go/no-go | Eén vorm voor het besluit bij elke poort (0.1 Poortdocument), en per station artefacten en processen | De mappen artefacten en processen | Eerste versie. De meeste artefacten zijn een voorstel en nog niet in een project gebruikt |
 | Criteria voor de go/no-go | Drie controlevragen per poort | [01 Controlevragen per poort](01%20Controlevragen%20per%20poort.md) | Eerste versie. Rond de teamdag zijn de vragen van de eerstvolgende poort in vier terugkoppelingen bij drie projecten als proef beantwoord. Er is nog geen besluit mee genomen |
 | Geschikt voor bottom-up en top-down | De metrolijn beschrijft vooral signalen die van onderaf komen | [05 Advies 2027](05%20Advies%202027.md), Verder uitwerken | Top-down is niet uitgewerkt en staat als punt in het advies |
-| Afstemming met de subdomeincoördinatoren en de digitaal strateeg | Het ontwerp is doorgelopen met de coördinator van CEDA, die ook subdomeincoördinator AI & Data Voorzieningen is. De digitaal strateeg deed mee in de werksessie van 22 oktober | [fase-2-vormmaking](../fase-2-vormmaking/) | De afstemming met de subdomeincoördinator Inzicht & Strategie is niet gedaan. Dat is een actiepunt voor de coördinator of de portfolio- en projectmanager na deze oplevering |
+| Afstemming met de subdomeincoördinatoren en de digitaal strateeg | Het ontwerp is doorgelopen met de coördinator van CEDA. De digitaal strateeg deed mee in de werksessie van 22 oktober | [fase-2-vormmaking](../fase-2-vormmaking/) | De afstemming met de subdomeincoördinator Inzicht & Strategie is niet gedaan. Dat is een actiepunt voor de coördinator of de portfolio- en projectmanager na deze oplevering |
 | Bijdragen aan een cultuur van open source en samenwerking | Deze repository is openbaar. De werkwijze is met het team gemaakt, in gesprekken, twee werksessies en reviews | Deze repository | Publicatie op de website van CEDA is op de teamdag genoemd en nog niet belegd |
 | Een rapport met het ontwerp | De documentatie in deze repository, ook als één bestand | [CEDA-metrolijn.html](CEDA-metrolijn.html) | Eerste versie, met een logboek van wijzigingen en een advies voor 2027 |
 
@@ -66,10 +66,10 @@ Ter overweging, in deze volgorde:
 
 De bredere overwegingen staan in [05 Advies 2027](05%20Advies%202027.md). De losse open punten na de teamdag staan in [07 Open punten na de teamdag](07%20Open%20punten%20na%20de%20teamdag.md) en in de issues van de ceda-wiki.
 
-## Wat de kwartiermaker nog doet tot 31 december 2026
+## Wat de kwartiermaker nog doet
 
 - De terugkoppeling van de teamdag is op 23 december in de metrolijn verwerkt, voor zover het om kleine aanpassingen ging. Het logboek en het advies voor 2027 zijn bijgewerkt (zie [Wijzigingen](04%20Wijzigingen.md)).
 - De aanpassingen aan de metrolijnpagina's als voorstel aan de curator van de ceda-wiki voorleggen, zodat de kopie in de wiki gelijk kan blijven.
-- Deze pagina en de lijst met open punten bespreken met de coördinator, en daarna met de hoeder en de MKM-ontwikkelaar.
+- Deze pagina en de lijst met open punten bespreken met de coördinator, in de eerste week van januari, en daarna met de hoeder en de MKM-ontwikkelaar.
 
-Na 31 december eindigt de opdracht. De kwartiermaker is informeel bereikbaar voor vragen over hoe iets bedoeld is.
+De opdracht eindigt op 31 december 2026. Daarna is de kwartiermaker informeel bereikbaar voor vragen over hoe iets bedoeld is.
